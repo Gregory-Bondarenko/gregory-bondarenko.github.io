@@ -122,7 +122,7 @@ def main():
     s = s.replace('href="cv.pdf"', 'href="/cv-en.pdf"')
     s = re.sub(r'(href|src)="(img|fonts)/', r'\1="/\2/', s)
     s = re.sub(r"url\(fonts/", "url(/fonts/", s)
-    s = re.sub(r"'img/", "'/img/", s)
+    s = s.replace("'img/", "'../img/")
     s = s.replace('href="favicon.ico"', 'href="/favicon.ico"')
 
     body = re.sub(r"<script.*?</script>|<style.*?</style>", "", s, flags=re.S)

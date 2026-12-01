@@ -507,6 +507,22 @@ a.cert-row{color:inherit;text-decoration:none}
 
       <article class="panel">
         <div class="panel-top">
+          <span class="tag">A/B</span>
+          <span class="period">2026</span>
+        </div>
+        <div class="panel-body">
+          <h3>A/B Testing Summer School, <span class='org'>X5 Tech</span></h3>
+          <p>Experiment design, statistical tests, bootstrapping, improving sensitivity and multiple testing. 9 modules, 36 lessons</p>
+          <div class="panel-bottom">
+            <div class="panel-foot">
+              <button class="cert-btn" onclick="openCert('x5')"><span>Certificate</span></button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-top">
           <span class="tag">DWH, Fintech</span>
           <span class="period">2025</span>
         </div>
@@ -757,17 +773,18 @@ a.cert-row{color:inherit;text-decoration:none}
 
 <script>
 const certImgs={
-  'changellenge':'/img/cert-changellenge.webp',
-  't1':'/img/cert-t1.webp',
-  'tomoru':'/img/cert-tomoru.webp',
-  'tgu':'/img/cert-tgu.webp',
-  'vk':'/img/cert-vk.webp',
-  'gradient':'/img/cert-gradient.webp',
-  'alfa':'/img/cert-alfa.webp',
-  'mlspec':'/img/cert-mlspec.webp',
-  'rosatom':'/img/cert-rosatom.webp',
-  'kvant':'/img/cert-kvant.webp',
-  'neftekod':'/img/cert-neftekod.webp'
+  'changellenge':'../img/cert-changellenge.webp',
+  't1':'../img/cert-t1.webp',
+  'tomoru':'../img/cert-tomoru.webp',
+  'tgu':'../img/cert-tgu.webp',
+  'vk':'../img/cert-vk.webp',
+  'gradient':'../img/cert-gradient.webp',
+  'alfa':'../img/cert-alfa.webp',
+  'mlspec':'../img/cert-mlspec.webp',
+  'x5':'../img/cert-x5.webp',
+  'rosatom':'../img/cert-rosatom.webp',
+  'kvant':'../img/cert-kvant.webp',
+  'neftekod':'../img/cert-neftekod.webp'
 };
 const certModal=document.getElementById('certModal');
 const modalImg=document.getElementById('modalImg');
