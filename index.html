@@ -301,6 +301,7 @@ h1,h2,h3,.hero-desc{text-wrap:balance}
 .cert-row.featured .name{color:var(--amber)}
 .cert-row .badge.muted{color:var(--muted);border-color:var(--line-strong)}
 a.cert-row{color:inherit;text-decoration:none}
+.pubs .pub-static{cursor:auto;border-bottom-color:var(--line)}
 .pubs .cert-list{grid-template-columns:1fr}
 .pubs .cert-row .name{max-width:72ch}
 .link-modal{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(7,8,10,0.55);opacity:0;visibility:hidden;transition:opacity .2s ease,visibility 0s linear .2s}
@@ -618,6 +619,13 @@ a.cert-row{color:inherit;text-decoration:none}
           </span>
           <span class="view" aria-hidden="true"></span>
         </div>
+        <div class="cert-row pub-static">
+          <span class="yr">2026</span>
+          <span class="txt">
+            <span class="name"><span data-ru="Обзор подходов к дообучению языковых моделей на доменных корпусах текста" data-en="A review of approaches to fine-tuning language models on domain-specific text corpora">Обзор подходов к дообучению языковых моделей на доменных корпусах текста</span><span class="badge" data-ru="РИНЦ" data-en="RSCI">РИНЦ</span></span>
+            <span class="issuer" data-ru="Прогресс и инновации: естественные, технические и прикладные науки, 2026, с.&nbsp;42–46" data-en="Progress and Innovations: Natural, Technical and Applied Sciences, 2026, pp.&nbsp;42–46">Прогресс и инновации: естественные, технические и прикладные науки, 2026, с.&nbsp;42–46</span>
+          </span>
+        </div>
       </div>
     </div>
     <button class="cert-more" data-ru="Показать ещё" data-en="Show more">Показать ещё</button>
@@ -847,7 +855,7 @@ document.addEventListener('keydown',e=>{
   if(e.key==='Escape')closeCert();
   if(e.key==='Tab'){e.preventDefault();document.getElementById('modalClose').focus();}
 });
-document.querySelectorAll('.cert-row').forEach(row=>{
+document.querySelectorAll('.cert-row[role=button]').forEach(row=>{
   row.addEventListener('keydown',e=>{
     if(e.key==='Enter'||e.key===' '){e.preventDefault();row.click();}
   });
