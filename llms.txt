@@ -1,0 +1,24 @@
+# Григорий Бондаренко / Gregory Bondarenko
+
+> Аналитик данных в ML-команде DSP МТС Web Services. Анализ поведения пользователей, продуктовая аналитика, оценка ML-моделей и работа с большими данными в AdTech. Data analyst on the DSP machine learning team at MTS Web Services, focused on user behavior, product analytics, ML model evaluation and large-scale data analysis in AdTech.
+
+## Русский
+
+- [Profile](https://gregory-bondarenko.ru/)
+- [Resume in Markdown](https://gregory-bondarenko.ru/resume.md)
+- [JSON Resume](https://gregory-bondarenko.ru/resume.json)
+- [PDF](https://gregory-bondarenko.ru/cv.pdf)
+
+## English
+
+- [Profile](https://gregory-bondarenko.ru/en/)
+- [Resume in Markdown](https://gregory-bondarenko.ru/en/resume.md)
+- [JSON Resume](https://gregory-bondarenko.ru/en/resume.json)
+- [PDF](https://gregory-bondarenko.ru/cv-en.pdf)
+
+## Profiles and research
+
+- [GitHub](https://github.com/Gregory-Bondarenko)
+- [ORCID](https://orcid.org/0009-0004-7783-2136)
+- [TableBench](https://github.com/Gregory-Bondarenko/tablebench)
+- [Cities Never Sleep](https://github.com/Gregory-Bondarenko/cities-never-sleep)
