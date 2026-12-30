@@ -28,21 +28,60 @@ ATTR_EN = {
 }
 
 HEAD = {
-    "title": "Gregory Bondarenko — Data Analyst | RANEPA | IT",
+    "title": "Gregory Bondarenko — Data/Product Analyst | RANEPA | IT",
     "author": "Gregory Bondarenko",
-    "description": "Gregory Bondarenko, data analyst at MTS Web Services, Moscow. Python, SQL, PySpark, BI, A/B testing. RANEPA student (Applied Informatics, Data Science), Changellenge Cup IT finalist",
+    "description": "Gregory Bondarenko — data analyst at MTS Web Services, Moscow. Product analytics, AdTech, Big Data and ML. Python, SQL, PySpark, A/B testing.",
     "keywords": "Gregory Bondarenko, data analyst, data analyst Moscow, data analyst portfolio, RANEPA, MTS, Python, SQL, PySpark, BI, A/B testing",
-    "og_title": "Gregory Bondarenko — Data Analyst",
-    "og_desc": "Data analyst at MTS Web Services. Python, SQL, BI, A/B. RANEPA student, Changellenge Cup IT finalist",
-    "tw_desc": "Data analyst at MTS Web Services. Python, SQL, BI, A/B. Changellenge Cup IT finalist",
+    "og_title": "Gregory Bondarenko — Data/Product Analyst | RANEPA | IT",
+    "og_desc": "Gregory Bondarenko — data analyst at MTS Web Services, Moscow. Product analytics, AdTech, Big Data and ML. Python, SQL, PySpark, A/B testing.",
+    "tw_desc": "Gregory Bondarenko — data analyst at MTS Web Services, Moscow. Product analytics, AdTech, Big Data and ML. Python, SQL, PySpark, A/B testing.",
 }
 
 JSONLD_EN = {
-    "name": "Gregory Bondarenko",
-    "alternateName": "Григорий Бондаренко",
-    "alumniOf": {"@type": "CollegeOrUniversity", "name": "RANEPA, Russian Presidential Academy of National Economy and Public Administration"},
-    "url": SITE + "/en/",
-    "address": {"@type": "PostalAddress", "addressLocality": "Moscow", "addressCountry": "RU"},
+    "Григорий": "Gregory",
+    "Бондаренко": "Bondarenko",
+    "Аналитик данных в ML-команде DSP МТС Web Services. Анализ поведения пользователей, продуктовая аналитика, оценка ML-моделей и работа с большими данными в AdTech": "Data analyst on the DSP machine learning team at MTS Web Services, focused on user behavior, product analytics, ML model evaluation and large-scale data analysis in AdTech",
+    "Продуктовая аналитика": "Product Analytics",
+    "Анализ воронок": "Funnel analysis",
+    "Математическая статистика": "Mathematical statistics",
+    "Финалист Changellenge Cup IT 2026, трек Data Analysis (P&G, МТС)": "Changellenge Cup IT 2026 finalist, Data Analysis track (P&G, MTS)",
+    "Кейс-Лаб ИТ КоР": "IT Case Lab",
+    "Росатом": "Rosatom",
+    "Летняя школа по A/B-тестированию": "A/B Testing Summer School",
+    "Школа аналитики DWH": "DWH Analytics School",
+    "Прикладная аналитика данных": "Applied Data Analytics",
+    "Эксперт по внедрению NLP-моделей": "NLP Models Implementation Expert",
+    "Разработчик на Python": "Python Developer",
+    "ТГУ": "TSU",
+    "Сертификат": "Certificate",
+    "Разработка правил фильтрации рекламного трафика с последующей проверкой командой в A/B-тестах. Снижение доли невалидного трафика примерно на 1,5%. Анализ постклик-воронки, бакетирование товаров, формирование пользовательского ядра и построение витрин на PySpark для Feature Store модели конверсии": "Developed ad traffic filtering rules subsequently A/B tested by the team. The share of invalid traffic fell by approximately 1.5%. Analyzed the post-click funnel, explored product bucketing, defined the core user cohort and built PySpark data marts for a conversion model feature store",
+    "Аналитик": "Analyst",
+    "Самостоятельное ведение технической и аналитической части 17 клиентских проектов. Разработка NLP-моделей для голосовых роботов, интеграция с CRM. Рост конверсии в лид в среднем на 20%": "Managed the technical and analytical work for 17 client projects. Developed NLP models for voice bots and integrated them with CRM systems. Lead conversion rates increased by 20% on average",
+    "Хакатон «Альфа-Будущее»": "Alfa Future Hackathon",
+    "Кредитный кабинет": "Credit dashboard",
+    "Хакни Квант": "Hackni Quant",
+    "Росатом и МФТИ, квантовые вычисления": "Rosatom and MIPT, quantum computing",
+    "Нефтекод": "Neftecode",
+    "ИТМО и Газпром нефть, мультиагентные системы": "ITMO and Gazprom Neft, multi-agent systems",
+    "Альфа-Будущее": "Alfa Future",
+    "Альфа-Банк, продуктовый кейс-чемпионат": "Alfa-Bank, product case championship",
+    "Градиент роста": "Gradient of Growth",
+    "ФКН НИУ ВШЭ и X5 Tech, машинное обучение": "HSE FCS and X5 Tech, machine learning",
+    "Многомасштабный анализ биржевых временных рядов на основе нейросетевых методов обработки данных": "Multi-scale analysis of stock market time series based on neural network data processing methods",
+    "Никита Сергеевич Кельмяшкин": "Nikita S. Kelmyashkin",
+    "Максим Геннадьевич Кузнецов": "Maksim G. Kuznetsov",
+    "Светлана Николаевна Савдур": "Svetlana N. Savdur",
+    "Мягкие измерения и вычисления": "Soft Measurements and Computing",
+    "Моделирование пользовательского поведения в мобильных приложениях средствами машинного обучения": "Modeling user behavior in mobile applications using machine learning",
+    "Обзор подходов к дообучению языковых моделей на доменных корпусах текста": "A review of approaches to fine-tuning language models on domain-specific text corpora",
+    "Прогресс и инновации: естественные, технические и прикладные науки": "Progress and Innovations: Natural, Technical and Applied Sciences",
+    "https://gregory-bondarenko.ru/#profile": "https://gregory-bondarenko.ru/en/#profile",
+    "Григорий Бондаренко — Data/Product Analyst | РАНХиГС | IT": "Gregory Bondarenko — Data/Product Analyst | RANEPA | IT",
+    "https://gregory-bondarenko.ru/": "https://gregory-bondarenko.ru/en/",
+    "https://gregory-bondarenko.ru/cv.pdf": "https://gregory-bondarenko.ru/cv-en.pdf",
+    "Москва": "Moscow",
+    "РАНХиГС — Президентская академия": "RANEPA, Russian Presidential Academy of National Economy and Public Administration",
+    "Григорий Бондаренко": "Gregory Bondarenko"
 }
 
 
@@ -112,7 +151,16 @@ def main():
 
     def fix_ld(m):
         data = json.loads(m.group(1))
-        data.update(JSONLD_EN)
+        def localize(value):
+            if isinstance(value, dict):
+                return {k: localize(v) for k, v in value.items()}
+            if isinstance(value, list):
+                return [localize(v) for v in value]
+            return JSONLD_EN.get(value, value)
+
+        data = localize(data)
+        data["inLanguage"] = "en"
+        data["mainEntity"]["alternateName"] = ["Григорий Бондаренко","Бондаренко Григорий Александрович","Grigory Bondarenko","Grigory A. Bondarenko"]
         return '<script type="application/ld+json">\n' + json.dumps(data, ensure_ascii=False, indent=2) + "\n</script>"
     s = sub1(r'<script type="application/ld\+json">\s*(\{.*?\})\s*</script>', fix_ld, s, re.S)
 
