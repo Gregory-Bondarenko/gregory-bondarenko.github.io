@@ -1,0 +1,249 @@
+{
+  "basics": {
+    "name": "Gregory Bondarenko",
+    "label": "Data Analyst / Product Analyst",
+    "summary": "Data analyst on the DSP machine learning team at MTS Web Services, focused on user behavior, product analytics, ML model evaluation and large-scale data analysis in AdTech",
+    "url": "https://gregory-bondarenko.ru/en/",
+    "email": "grisha.bondarenko76@gmail.com",
+    "location": {
+      "city": "Moscow",
+      "countryCode": "RU"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "Gregory-Bondarenko",
+        "url": "https://github.com/Gregory-Bondarenko"
+      },
+      {
+        "network": "ORCID",
+        "username": "0009-0004-7783-2136",
+        "url": "https://orcid.org/0009-0004-7783-2136"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "MTS Web Services",
+      "position": "Data Analyst",
+      "startDate": "2026-03",
+      "summary": "Developed ad traffic filtering rules subsequently A/B tested by the team. The share of invalid traffic fell by approximately 1.5%. Analyzed the post-click funnel, explored product bucketing, defined the core user cohort and built PySpark data marts for a conversion model feature store"
+    },
+    {
+      "name": "Tomoru",
+      "position": "Analyst",
+      "startDate": "2025-04",
+      "summary": "Managed the technical and analytical work for 17 client projects. Developed NLP models for voice bots and integrated them with CRM systems. Lead conversion rates increased by 20% on average",
+      "endDate": "2025-09"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "IT Case Lab",
+      "issuer": "Rosatom"
+    },
+    {
+      "name": "A/B Testing Summer School",
+      "issuer": "X5 Tech"
+    },
+    {
+      "name": "DWH Analytics School",
+      "issuer": "T1"
+    },
+    {
+      "name": "Machine Learning Specialization",
+      "issuer": "Stanford Online / DeepLearning.AI"
+    },
+    {
+      "name": "Product Analytics",
+      "issuer": "VK Education"
+    },
+    {
+      "name": "Applied Data Analytics",
+      "issuer": "VK"
+    },
+    {
+      "name": "NLP Models Implementation Expert",
+      "issuer": "Tomoru"
+    },
+    {
+      "name": "Python Developer",
+      "issuer": "TSU"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Multi-scale analysis of stock market time series based on neural network data processing methods",
+      "publisher": "Soft Measurements and Computing",
+      "releaseDate": "2026",
+      "authors": [
+        "Nikita S. Kelmyashkin",
+        "Maksim G. Kuznetsov",
+        "Gregory Bondarenko"
+      ],
+      "summary": "№ 11-3, DOI 10.36871/26189976.2026.11-3.025, pp. 268–279",
+      "url": "https://doi.org/10.36871/26189976.2026.11-3.025"
+    },
+    {
+      "name": "Modeling user behavior in mobile applications using machine learning",
+      "publisher": "Soft Measurements and Computing",
+      "releaseDate": "2026",
+      "authors": [
+        "Gregory Bondarenko",
+        "Svetlana N. Savdur",
+        "Nikita S. Kelmyashkin"
+      ],
+      "summary": "№ 10-3, DOI 10.36871/26189976.2026.10-3.003, pp. 25–34",
+      "url": "https://doi.org/10.36871/26189976.2026.10-3.003"
+    },
+    {
+      "name": "A review of approaches to fine-tuning language models on domain-specific text corpora",
+      "publisher": "Progress and Innovations: Natural, Technical and Applied Sciences",
+      "releaseDate": "2026",
+      "authors": [
+        "Gregory Bondarenko"
+      ],
+      "summary": "ISBN 978-5-00179-900-9, pp. 42–46"
+    }
+  ],
+  "projects": [
+    {
+      "name": "TableBench",
+      "url": "https://github.com/Gregory-Bondarenko/tablebench",
+      "description": "Runtime and memory benchmarks for tabular data processing"
+    },
+    {
+      "name": "Cities Never Sleep",
+      "url": "https://github.com/Gregory-Bondarenko/cities-never-sleep",
+      "description": "Nighttime lights in 1,118 Russian cities using VIIRS satellite data from 2012 to 2024"
+    },
+    {
+      "name": "Changellenge Cup IT",
+      "url": "https://github.com/Gregory-Bondarenko/changellenge-cup_it-mts",
+      "description": "MTS building height estimation challenge. Data analyst and PM on the fourth-place team"
+    },
+    {
+      "name": "Alfa Future",
+      "url": "https://github.com/Gregory-Bondarenko/alfa-hack-2026",
+      "description": "Team prototype of a credit dashboard for entrepreneurs"
+    },
+    {
+      "name": "SQL",
+      "url": "https://github.com/Gregory-Bondarenko/Educational-projects/tree/main/shop-sql-practice",
+      "description": "PostgreSQL coursework on an e-commerce funnel, cohorts and RFM analysis"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Analytics",
+      "keywords": [
+        "Product analytics",
+        "AdTech",
+        "Funnels",
+        "Statistics",
+        "A/B testing"
+      ]
+    },
+    {
+      "name": "SQL & Big Data",
+      "keywords": [
+        "SQL",
+        "PostgreSQL",
+        "ClickHouse",
+        "Hive",
+        "PySpark",
+        "Hadoop",
+        "ETL"
+      ]
+    },
+    {
+      "name": "Python & ML",
+      "keywords": [
+        "Python",
+        "pandas",
+        "NumPy",
+        "scikit-learn",
+        "CatBoost",
+        "NLP",
+        "Feature Store"
+      ]
+    },
+    {
+      "name": "BI",
+      "keywords": [
+        "Power BI",
+        "Superset",
+        "Plotly",
+        "Matplotlib",
+        "Seaborn"
+      ]
+    },
+    {
+      "name": "LLM",
+      "keywords": [
+        "Claude Code",
+        "Cursor",
+        "MCP",
+        "Ollama",
+        "RAG"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RANEPA, Russian Presidential Academy of National Economy and Public Administration",
+      "area": "Applied Informatics",
+      "studyType": "Bachelor’s program",
+      "startDate": "2023",
+      "endDate": "2027"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Changellenge Cup IT 2026 finalist, Data Analysis track (P&G, MTS)",
+      "date": "2026",
+      "awarder": "Changellenge"
+    }
+  ],
+  "events": [
+    {
+      "name": "Alfa Future Hackathon",
+      "year": "2026",
+      "description": "Credit dashboard"
+    },
+    {
+      "name": "Hackni Quant",
+      "year": "2026",
+      "description": "Rosatom and MIPT, quantum computing"
+    },
+    {
+      "name": "Neftecode",
+      "year": "2026",
+      "description": "ITMO and Gazprom Neft, multi-agent systems"
+    },
+    {
+      "name": "Alfa Future",
+      "year": "2026",
+      "description": "Alfa-Bank, product case championship"
+    },
+    {
+      "name": "Gradient of Growth",
+      "year": "2026",
+      "description": "HSE FCS and X5 Tech, machine learning"
+    }
+  ],
+  "languages": [
+    {
+      "language": "Russian",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "B1–B2"
+    },
+    {
+      "language": "Turkish",
+      "fluency": "A1"
+    }
+  ]
+}
