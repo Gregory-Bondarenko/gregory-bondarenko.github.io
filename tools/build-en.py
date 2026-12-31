@@ -183,6 +183,8 @@ def main():
 
     DST.parent.mkdir(exist_ok=True)
     DST.write_text(s, encoding="utf-8")
+    from sitemap import update_sitemap
+    update_sitemap(ROOT)
     print(f"Готово: {DST.relative_to(ROOT)}, {len(s.encode()) // 1024} КБ")
 
 

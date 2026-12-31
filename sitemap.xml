@@ -4,7 +4,7 @@
     <loc>https://gregory-bondarenko.ru/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://gregory-bondarenko.ru/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gregory-bondarenko.ru/en/"/>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-31</lastmod> <!-- html-sha256: d0d543f370c5c6e428880122e90c87935867d5e3d8b806ff5363c60494d6190b -->
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -12,7 +12,7 @@
     <loc>https://gregory-bondarenko.ru/en/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://gregory-bondarenko.ru/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gregory-bondarenko.ru/en/"/>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-31</lastmod> <!-- html-sha256: 0d3ddcea4bd88f19561c1bb40fc7f35606c661af6bca09f5fad9b0a44fd6c93c -->
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
